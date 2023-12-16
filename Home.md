@@ -50,7 +50,7 @@ Assembling the r2d3-drone is a straightforward process, especially with our late
 
 For a visual guide to the assembly process, including detailed photographs demonstrating how to put together the various components, please visit [the Mounting section](patata). This section offers step-by-step visual instructions, making it easier for you to follow along and successfully assemble your r2d3-drone.
 
-### 7. Phase 3
+## 7. Phase 3
 
 Currently, our project is entering an exciting phase of development, known as Phase 3. In this stage, we are focusing on two critical components: the protective ball and the gimbal. While the designs for these parts are fully prepared, we have encountered a temporary setback due to the limitations of our current 3D printing capabilities. Specifically, the size of these components exceeds the printing capacity of our available equipment.
 
