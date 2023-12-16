@@ -22,7 +22,7 @@ We are committed to open-source principles, and all our work is licensed under t
 
 ## 2. Electronics 
 
-The r2d3-drone project offers flexibility in terms of electronic hardware choices, constrained primarily by considerations of weight and size. Nonetheless, modifications to the CAD files can accommodate different hardware configurations. Our design primarily utilizes readily accessible components or recycled ones, particularly focusing on parts such as motors, ESC, and batteries that are easily interchangeable. For more detailed information, please visit the [Electronics section](patata).
+The r2d3-drone project offers flexibility in terms of electronic hardware choices, constrained primarily by considerations of weight and size. Nonetheless, modifications to the CAD files can accommodate different hardware configurations. Our design primarily utilizes readily accessible components or recycled ones, particularly focusing on parts such as motors, ESC, and batteries that are easily interchangeable. For more detailed information, please visit the [Electronics section](https://github.com/JSA02/r2d3-drone/wiki/Electronics).
 
 ## 3. Modeling 
 
@@ -30,25 +30,25 @@ We have meticulously designed a variety of prototypes for the different componen
 
 For those looking for the most reliable and tested versions of our components, the [Working section](https://github.com/JSA02/r2d3-drone/tree/main/hw/working) is your go-to resource. Here, you'll find the current "stable" versions of each part, which have been through rigorous testing and refinement to ensure optimal performance.
 
-For a comprehensive understanding of the electronic components and their configurations in our drone, please visit the [Electronics section](patata).
+For a comprehensive understanding of the electronic components and their configurations in our drone, please visit the [Electronics section](https://github.com/JSA02/r2d3-drone/wiki/Modeling).
 
 ## 4. 3D printing
 
 For the production of our drone pieces, we utilized the Elegoo Neptune 4 Pro 3D printer. Each component version is represented by an STL file, which we processed using Ultimaker Cura 4.13, the most commonly used slicing software. 
 
-For those interested in the specifics of our 3D printing process, including a detailed printing guide and a comprehensive table outlining material usage and associated plastic costs, please visit the [3D Printing section](patata). This section provides valuable insights into our printing strategies and resource management, ensuring you have all the information needed for replicating or modifying our designs.
+For those interested in the specifics of our 3D printing process, including a detailed printing guide and a comprehensive table outlining material usage and associated plastic costs, please visit the [3D Printing section](https://github.com/JSA02/r2d3-drone/wiki/3D-Printing). This section provides valuable insights into our printing strategies and resource management, ensuring you have all the information needed for replicating or modifying our designs.
 
 ## 5. Software
 
 In line with our project's primary objective, which is centered around the design and construction of the drone, we have chosen not to focus extensively on the complexities of drone control software. Consequently, for the software aspect, we've employed standard, widely-used firmware and configuration applications, notably BetaFlight. This choice ensures that our project remains accessible and manageable, particularly for those who may not have deep expertise in drone software.
 
-[Within this section](patata), we provide comprehensive details about the necessary firmware compatible with our specific hardware configuration. Additionally, we outline a step-by-step process for configuring the drone using these software tools. This guidance is designed to facilitate a smooth setup process, ensuring that users can effectively operate and control the drone with minimal complications.
+[Within this section](https://github.com/JSA02/r2d3-drone/wiki/Software), we provide comprehensive details about the necessary firmware compatible with our specific hardware configuration. Additionally, we outline a step-by-step process for configuring the drone using these software tools. This guidance is designed to facilitate a smooth setup process, ensuring that users can effectively operate and control the drone with minimal complications.
 
 ## 6. Mounting
 
 Assembling the r2d3-drone is a straightforward process, especially with our latest refined designs. You will need a few basic tools to complete the assembly: a soldering iron for making electrical connections and a screwdriver for the mechanical components. These tools are essential for ensuring secure and reliable connections throughout the drone.
 
-For a visual guide to the assembly process, including detailed photographs demonstrating how to put together the various components, please visit [the Mounting section](patata). This section offers step-by-step visual instructions, making it easier for you to follow along and successfully assemble your r2d3-drone.
+For a visual guide to the assembly process, including detailed photographs demonstrating how to put together the various components, please visit [the Mounting section](https://github.com/JSA02/r2d3-drone/wiki/Mounting). This section offers step-by-step visual instructions, making it easier for you to follow along and successfully assemble your r2d3-drone.
 
 ## 7. Phase 3
 
