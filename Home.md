@@ -30,7 +30,7 @@ We have meticulously designed a variety of prototypes for the different componen
 
 For those looking for the most reliable and tested versions of our components, the [Working section](https://github.com/JSA02/r2d3-drone/tree/main/hw/working) is your go-to resource. Here, you'll find the current "stable" versions of each part, which have been through rigorous testing and refinement to ensure optimal performance.
 
-For a comprehensive understanding of the electronic components and their configurations in our drone, please visit the [Electronics section](https://github.com/JSA02/r2d3-drone/wiki/Modeling).
+For a comprehensive understanding of the electronic components and their configurations in our drone, please visit the [Modeling section](https://github.com/JSA02/r2d3-drone/wiki/Modeling).
 
 ## 4. 3D printing
 
