@@ -12,7 +12,7 @@ The components listed here represent the minimum recommended specifications. Whi
     * [Energy supply](#energy-supply)
     * [Flight controller](#flight-controller)
     * [RC control system](#rc-control-system)
-    * [Propulsion system](#propulstion-system)
+    * [Propulsion system](#propulsion-system)
 * [Connection schematics](#connection-schematics)
 
 ## Component List
