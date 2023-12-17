@@ -103,6 +103,30 @@ We already owned a lipo charger. Any available one would be suitable, specially 
 - For a detailed guide, see [How to Bind with External FrSky XM/XM+ Receiver](https://support.betafpv.com/hc/en-us/articles/900003638066-How-to-Bind-with-External-Frsky-XM-XM-Receiver).
 - For additional information, refer to the [FrSky XM+ Receiver manual](https://www.frsky-rc.com/wp-content/uploads/Downloads/Manual/XM%2B/XM%2B%20ACCESS%20-manual.pdf).
 
+### Propulsion System
 
+![imagen](https://github.com/JSA02/r2d3-drone/assets/73278373/04f4f72d-f446-4af5-807a-b9ae9c8a352e)
 
+#### Motor Connection
+- The motors come with three pins, which can be connected in any sequence to the corresponding three pins on the ESCs.
+- Given the average battery output of 14.63A and a motor KV rating of 2300, the produced RPM (Revolutions Per Minute) can be calculated as follows:
+  - RPM = KV rating * Battery Voltage
+  - Assuming a 11.1V battery, RPM = 2300 KV * 11.1V = 25,530 RPM
 
+#### ESC Operation
+- ESCs modulate motor speed by transmitting pulses of varying lengths (PWM - Pulse Width Modulation).
+- The ESCs in this setup do not support reversing the motor's rotation direction. 
+- To achieve the correct rotation direction, the motor cables must be manually switched until the desired direction is attained.
+
+#### Motor Rotation Direction
+- Different motors on the drone need to rotate in opposite directions to ensure stable flight and maneuverability.
+- This is crucial for balancing the torque produced by each motor and for controlling the drone's yaw (rotation about the vertical axis).
+- Specific configurations for motor direction will be detailed in the flight controller configuration, within the software section.
+
+In the modeling section, we detail the specifications of the custom propellers we have designed for this drone. Simply attach the CW or CCW version to the motor depending on the rotation direction. 
+
+## Connection Schematics
+
+![schematics](https://github.com/JSA02/r2d3-drone/assets/73278373/13bfe064-9032-4d50-abb2-1de10376b26c). 
+
+This is a general setup, the connection of the ESCs and the RC receiver may vary slightly. For example, the ESCs may not have a telemetry cable. Please check thoroughly the connection manual of each component before powering things up!
