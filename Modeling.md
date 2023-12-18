@@ -14,6 +14,7 @@ In this section, we will look into the 3D modeling process used for designing va
     * [Second Version](#second-version)
     * [Working Version](#working-version)
     * [Propellers](#propellers)
+* [Phase Three](#phase-three)
 
 ## Original Idea
 
@@ -128,5 +129,28 @@ This version marks a significant milestone in our project, showcasing our abilit
 About the propelleres, we wont include images of all the four existing versions due to their similarity. However  you may find that we designed four different versions adjusting size and atack angle. Its important to notice we designed toroidal propellers because with the imperfections carried in the printing proces we needed something that made as litle as possible noise.
 
 
+## Phase three
+
+### Chasis
+
+In phase three, our focus shifted to refining the chassis to meet specific operational objectives. A key feature in this design phase was the integration of axes extending from the drone. These axes play a crucial role in enabling the drone to pivot inside a gimbal, which is essential for its rolling movement, particularly when moving forward and backward on the ground.
+
+To ensure these axes were not overly long and fragile, we added a reinforced border to the existing working chassis. This border serves as the point from which the axes protrude:
+
+<p align="center">
+  <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/86a92fe5-6ad9-4a01-bd2c-e88352f3560a" alt="R2D3-Drone Version 6"/>
+</p>
+
+### Gimbal
+
+Instead of directly attaching the axes to the sphere, we connected them to a gimbal in order to achieve omnidirectional movement. This setup allows the drone to tilt sideways and maneuver with greater flexibility.
+
+When the drone tilts, it simultaneously tilts the gimbal. This mechanism enables the gimbal to pivot within the sphere, mirroring the drone's movements:
+
+<p align="center">
+  <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/8cf45e3c-07f6-429b-a624-7acf31eea79a" alt="R2D3-Drone Gimbal"/>
+</p>
+
+### Sphere
 
 
