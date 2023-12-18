@@ -76,7 +76,7 @@ These images illustrate the step-by-step progression from a sketch to a 3D model
 
 Building upon the initial layer and additional sketches, we achieved our first tangible milestone: the first 3D-printed version of our drone. This design incorporated a top base for the flight controller and a lower cage for the battery. Strategically placing the battery below was crucial for stability, especially when the drone operated inside the sphere, where there is no ground contact at the starting point.
 
-### First Printed Model
+#### First Printed Model
 
 Here is how our first printed version looked:
 
