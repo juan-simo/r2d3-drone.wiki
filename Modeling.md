@@ -70,7 +70,7 @@ With that first layer and a few more sketches we ended up with the first version
 This first version looked like this:
 
 <p align="center">
-  <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/c476f1fe-6278-4bb9-a236-2deb33723f61" alt="r2d3-drone version 1"/>
+  <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/93c982fe-38f8-4d15-a325-deaccfdf73ff" alt="r2d3-drone version 1"/>
 </p>
 
 However we quickly realized we needed some cuts for the cables to the mottors and in orther to connect the controller to the computer. So after a few designes we decided to go with this one as our next printable version:
