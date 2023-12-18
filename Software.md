@@ -71,3 +71,33 @@ For the receiver, we used this specific firmware version: [XM+ ACCST 2.1.0 LBT F
 A critical aspect of this process is ensuring that the cables of the receiver are connected to the correct pins in the receiver. A faulty connection can lead to incomplete or incorrect firmware loading, potentially causing operational issues with the RC components. Therefore, we advise taking extra care during this step to confirm that all connections are correct and stable.
 
 ![imagen](https://github.com/JSA02/r2d3-drone/assets/73278373/a2831a16-ac81-429b-a746-b620a07bffb7)
+
+## Flight Controller Configuration
+
+Configuring the drone's flight controller involved a series of critical steps:
+
+1. **Port Configuration**: 
+
+![Port Configuration Image](https://github.com/JSA02/r2d3-drone/assets/73278373/4ceaa89c-6dfb-4540-b507-130c791aefaa)
+
+We established the physical port connection on the board for the receiver, utilizing SBUS for communication ([Understanding RC Protocols](https://oscarliang.com/rc-protocols/)).
+
+2. **Board Orientation Adjustment**: 
+
+![Board Orientation Image](https://github.com/JSA02/r2d3-drone/assets/73278373/50b32c61-3369-48c7-bd8f-ab9a3947eeda)
+
+Due to spatial constraints, our board was positioned unconventionally. We adjusted by simply rotating it for optimal alignment.
+
+3. **Stick Testing and Protocol Selection**: 
+
+![Stick Testing Image](https://github.com/JSA02/r2d3-drone/assets/73278373/b44f90f9-a5e2-449d-a7c3-656ec695bd46)
+
+This step involved verifying the stick inputs and selecting the appropriate communication protocol.
+
+4. **Motor Direction Setup and Testing**: 
+
+![Motor Direction Setup Image](https://github.com/JSA02/r2d3-drone/assets/73278373/5b6b83c8-7b3a-4df7-b481-b396ea823ee8)
+
+By activating the "Reorder Motors" button with the battery connected, a configuration wizard was launched. This allowed us to identify each motor, ensuring correct placement and rotational direction. Please be aware, this must not be activated with the props!!
+
+We activated it with the props trying to loosen a screw. Did not work, don't try anything with the props on. 
