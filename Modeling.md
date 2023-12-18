@@ -24,8 +24,6 @@ Our initial design idea was quite unique: a drone encased in a sphere. This desi
 
 2. **Safety:** The spherical shape is also crucial for protecting the drone's surroundings. It prevents outside obstacles from coming into contact with the high-speed spinning propellers.
 
-### Staying True to Our Original Design
-
 Throughout the development process, we kept close to this original concept. To give you a better idea of what we envisioned, here's a link to the 3D model of our drone chassis:
 <p align="center">
   <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/0306285b-01b5-4ff6-afe4-ee4d14b88a19" alt="r2d3-drone logo"/>
