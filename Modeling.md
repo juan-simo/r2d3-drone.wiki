@@ -15,9 +15,9 @@ In this section, we will look into the 3D modeling process used for designing va
     * [Working Version](#working-version)
     * [Propellers](#propellers)
 * [Phase Three](#phase-three)
-    *[Chassis](#chassis)
-    *[Gimbal](#gimbal)
-    *[Sphere](#sphere)
+    * [Chassis](#chassis)
+    * [Gimbal](#gimbal)
+    * [Sphere](#sphere)
 
 ## Original Idea
 
