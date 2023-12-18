@@ -93,5 +93,10 @@ We noticed a need for larger propellers for better flight, which led to a slight
 While we initially designed some holes in order to fit a lid for cable management and securing components. Tape proved more effective for these purposes, so the final version has a simplified, rectangular lid which is in our repository for those interested.
 
 
+While assembling, we realised that due to the length of our screws and the form of the base of the  mottors we werent getting the strong hold on them we needed. In order to solve it we took mesaures of all of it (previously impossible because it was built in the phase one drone) and made a few holes in our model so they would fit perfectly:
 
+<p align="center">
+  <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/90df31de-96f2-44d6-9d69-a360470cb4b5" alt="r2d3-drone version 5"/>
+</p>
 
+Whit that donne we had a working drone, were every part of the chassis was disigned and printted by ourselves and which you can find all the FreeCad files in our repository, this version in [working versions](https://github.com/JSA02/r2d3-drone/tree/main/hw/tests) and the resto in [tests](https://github.com/JSA02/r2d3-drone/tree/main/hw/tests).
