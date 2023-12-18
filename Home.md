@@ -55,5 +55,8 @@ For a visual guide to the assembly process, including detailed photographs demon
 Currently, our project is entering an exciting phase of development, known as Phase 3. In this stage, we are focusing on two critical components: the protective ball and the gimbal. While the designs for these parts are fully prepared, we have encountered a temporary setback due to the limitations of our current 3D printing capabilities. Specifically, the size of these components exceeds the printing capacity of our available equipment.
 
 As a result, we are presently unable to physically print and subsequently test these components to refine their designs. However, we are dedicated to overcoming this challenge. We are actively exploring solutions to expand our printing capabilities or modify the designs to fit our current resources. Updates on our progress and any breakthroughs in this phase will be shared in this section as we continue to advance the r2d3-drone project.
-![Bye!](https://github.com/JSA02/r2d3-drone/assets/40263997/b88a82aa-1000-42da-b4e5-ddff38c69c9b)
+
+<p align="center">
+   <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/b88a82aa-1000-42da-b4e5-ddff38c69c9b"
+</p>
 
