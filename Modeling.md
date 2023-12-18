@@ -47,18 +47,22 @@ In addition to FreeCAD, we employed **OpenSCAD** for the propeller designs. Alth
 
 Through these software choices, we were able to progress towards a drone design that was both compact and customizable.
 
-## First version
+## First Version
 
-We started this version by designing a croquis with the measures we had taken in phase one. This way we ended up having a nice base to work from:
+The development of our first version began with designing a sketch (croquis) based on the measurements taken in phase one. This provided us with a solid foundation to build upon. Below are the images showcasing the stages of our design process:
 
-<p align="left">
-  <img src="https://github.com/JSA02/r2d3-drone/blob/main/doc/img/chassis/initial_croquis.png" alt="initial croquis" width="200" height="200"/>
-</p>
+<div align="center">
+  <img src="https://github.com/JSA02/r2d3-drone/blob/main/doc/img/chassis/initial_croquis.png" alt="Initial Croquis" width="200" height="200"/>
+  <img src="https://github.com/JSA02/r2d3-drone/blob/main/doc/img/chassis/complete_croquis.png" alt="Complete Croquis" width="200" height="200"/>
+  <img src="https://github.com/JSA02/r2d3-drone/blob/main/doc/img/chassis/extruded.png" alt="Extruded" width="200" height="200"/>
+</div>
 
-<p align="center">
-  <img src="https://github.com/JSA02/r2d3-drone/blob/main/doc/img/chassis/complete_croquiis.png" alt="complete croquis" width="200" height="200"/>
-</p>
-<p align="right">
-  <img src="https://github.com/JSA02/r2d3-drone/blob/main/doc/img/chassis/extruded.png" alt="extruded" width="200" height="200"/>
-</p>
+1. **Initial Sketch:** The first image represents the initial croquis, giving us a basic outline to start with.
+
+2. **Complete Sketch:** The second image shows the complete croquis with detailed dimensions and layout.
+
+3. **3D Model:** The third image is of the extruded 3D model, bringing our first design to life from the sketches.
+
+These images illustrate the step-by-step progression from a sketch to a 3D model.
+
 
