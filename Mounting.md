@@ -102,8 +102,9 @@ Fourth, repeat the second step, this time with the gimbal:
 Five, assemble the sphere arround it, and similarly than in step 3 use screws of your choice to fix it to the gimbal axis:
 
 <p align="center">
-  <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/48d72f83-fc73-4beb-9ce5-1f5f7e70122e" alt="r2d3-drone gimbal-sphere"
+  <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/d128602e-5d80-4ca2-81a7-db582fbc8a66" alt="r2d3-drone gimbal-sphere"
 </p>
+
 
 
 
