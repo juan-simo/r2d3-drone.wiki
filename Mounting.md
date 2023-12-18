@@ -1,1 +1,1 @@
-Patata
+![Assemble](https://github.com/JSA02/r2d3-drone/assets/40263997/d4ac89a1-a646-430a-bd3d-a7b3e38e6364)
