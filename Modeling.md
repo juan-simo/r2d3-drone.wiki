@@ -50,7 +50,15 @@ Through these software choices, we were able to progress towards a drone design 
 ## First version
 
 We started this version by designing a croquis with the measures we had taken in phase one. This way we ended up having a nice base to work from:
-![initial croquis](https://github.com/JSA02/r2d3-drone/blob/main/doc/img/chassis/initial_croquis.png)
-![complete croquis](https://github.com/JSA02/r2d3-drone/blob/main/doc/img/chassis/complete_croquiis.png)
-![after extrusion](https://github.com/JSA02/r2d3-drone/blob/main/doc/img/chassis/extruded.png)
+
+<p align="left">
+  <img src="https://github.com/JSA02/r2d3-drone/blob/main/doc/img/chassis/initial_croquis.png" alt="initial croquis" width="200" height="200"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/JSA02/r2d3-drone/blob/main/doc/img/chassis/complete_croquiis.png" alt="complete croquis" width="200" height="200"/>
+</p>
+<p align="right">
+  <img src="https://github.com/JSA02/r2d3-drone/blob/main/doc/img/chassis/extruded.png" alt="extruded" width="200" height="200"/>
+</p>
 
