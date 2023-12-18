@@ -47,7 +47,7 @@ In addition to FreeCAD, we employed **OpenSCAD** for the propeller designs. Alth
 
 Through these software choices, we were able to progress towards a drone design that was both compact and customizable.
 
-## First Version
+### First Version
 
 The development of our first version began with designing a sketch (croquis) based on the measurements taken in phase one. This provided us with a solid foundation to build upon. Below are the images showcasing the stages of our design process:
 
@@ -75,7 +75,7 @@ Here is how our first printed version looked:
   <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/93c982fe-38f8-4d15-a325-deaccfdf73ff" alt="r2d3-drone version 1"/>
 </p>
 
-### Iteration for Cable Management
+### Second version
 
 However, we soon realized the need for modifications to accommodate cables for the motors and to connect the controller to the computer. After evaluating several designs, we settled on this as our next version to be 3D printed:
 
@@ -93,10 +93,33 @@ We noticed a need for larger propellers for better flight, which led to a slight
 While we initially designed some holes in order to fit a lid for cable management and securing components. Tape proved more effective for these purposes, so the final version has a simplified, rectangular lid which is in our repository for those interested.
 
 
-While assembling, we realised that due to the length of our screws and the form of the base of the  mottors we werent getting the strong hold on them we needed. In order to solve it we took mesaures of all of it (previously impossible because it was built in the phase one drone) and made a few holes in our model so they would fit perfectly:
+### Working version
+
+During the assembly process, we encountered a challenge with the motor mounts. The screws we had and the base shape of the motors didn't provide the strong, secure attachment we needed. To fix this, we took precise measurements of the motors and screws, which we couldn't do earlier as they were part of the phase one drone. Using these measurements, we modified our model to include custom holes that perfectly fit the motor mounts:
 
 <p align="center">
-  <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/90df31de-96f2-44d6-9d69-a360470cb4b5" alt="r2d3-drone version 5"/>
+  <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/90df31de-96f2-44d6-9d69-a360470cb4b5" alt="R2D3-Drone Version 5"/>
 </p>
 
-Whit that donne we had a working drone, were every part of the chassis was disigned and printted by ourselves and which you can find all the FreeCad files in our repository, this version in [working versions](https://github.com/JSA02/r2d3-drone/tree/main/hw/tests) and the resto in [tests](https://github.com/JSA02/r2d3-drone/tree/main/hw/tests).
+
+With these modifications, we successfully created a fully functional drone. Every part of the chassis was designed and printed by our team. 
+
+### Propellers
+In our propeller design, we created four different versions. While each varies in size and attack angle, they are visually similar, so we've chosen not to include images of all four. However, these subtle differences are critical for optimizing drone performance under different conditions.
+
+<p align="center">
+  <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/61f602dd-cec8-456a-b5a1-abc0567984b2" alt="R2D3-Drone Propeller"/>
+</p>
+
+A key aspect of our design was the choice of toroidal propellers. This decision was driven by the need to minimize noise — a challenge exacerbated by the imperfections inherent in the 3D printing process. Toroidal propellers are better suited for reducing noise levels, making them an ideal choice for our drone.
+
+#### Accessing Our Designs
+You can find all the FreeCAD files of our drone in our repository. The files for this working version are available in the [Working Versions](https://github.com/JSA02/r2d3-drone/tree/main/hw/tests) section, and other test designs can be found under [Tests](https://github.com/JSA02/r2d3-drone/tree/main/hw/tests).
+
+This version marks a significant milestone in our project, showcasing our ability to design and fabricate a drone that meets our specific requirements and goals.
+
+About the propelleres, we wont include images of all the four existing versions due to their similarity. However  you may find that we designed four different versions adjusting size and atack angle. Its important to notice we designed toroidal propellers because with the imperfections carried in the printing proces we needed something that made as litle as possible noise.
+
+
+
+
