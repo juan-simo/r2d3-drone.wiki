@@ -131,6 +131,16 @@ This version marks a significant milestone in our project, showcasing our abilit
 
 About the propelleres, we wont include images of all the four existing versions due to their similarity. However  you may find that we designed four different versions adjusting size and atack angle. Its important to notice we designed toroidal propellers because with the imperfections carried in the printing proces we needed something that made as litle as possible noise.
 
+#### Elevate the propellers
+
+Due to an accident we created this simple disc so the propellers had a bit more hight and ensure there was no unwanted friction with other components:
+
+
+<p align="center">
+  <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/ea9359f0-ed0a-4640-93ad-cfe37ba1b805" alt="R2D3-Drone Propeller Elevator"/>
+</p>
+
+
 
 ## Phase three
 
