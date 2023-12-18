@@ -18,6 +18,9 @@ In this section, we will look into the 3D modeling process used for designing va
     * [Chassis](#chassis)
     * [Gimbal](#gimbal)
     * [Sphere](#sphere)
+    * [Axis](#axis)
+* [Accessing Our Designs](#accessing-our-designs)
+
 
 ## Original Idea
 
@@ -124,9 +127,6 @@ In our propeller design, we created four different versions. While each varies i
 
 A key aspect of our design was the choice of toroidal propellers. This decision was driven by the need to minimize noise — a challenge exacerbated by the imperfections inherent in the 3D printing process. Toroidal propellers are better suited for reducing noise levels, making them an ideal choice for our drone.
 
-#### Accessing Our Designs
-You can find all the FreeCAD files of our drone in our repository. The files for this working version are available in the [Working Versions](https://github.com/JSA02/r2d3-drone/tree/main/hw/tests) section, and other test designs can be found under [Tests](https://github.com/JSA02/r2d3-drone/tree/main/hw/tests).
-
 This version marks a significant milestone in our project, showcasing our ability to design and fabricate a drone that meets our specific requirements and goals.
 
 About the propelleres, we wont include images of all the four existing versions due to their similarity. However  you may find that we designed four different versions adjusting size and atack angle. Its important to notice we designed toroidal propellers because with the imperfections carried in the printing proces we needed something that made as litle as possible noise.
@@ -172,4 +172,43 @@ To ensure the sphere remained intact during operation, we intended to utilized t
   <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/3eb08f9b-0c64-4d1e-8232-81d97ae948bf" alt="R2D3-Drone Screw"/>
 </p>
 
+#### Size problems
 
+One of the challenges we faced with the sphere design was its size. With a diameter of 40 cm, the halves were too large to be printed on our 3D printer. This necessitated a further division of the sphere.
+
+To overcome the size limitation, we decided to divide each half of the sphere into four quarters, resulting in eight pieces in total. This division made the parts almost small enough to fit within the print bed of our 3D printer:
+
+
+<div align="center">
+  <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/0a6e00d5-bcb3-4f85-8699-f276e8ce3036" alt="Female quarter" width="250" height="250"/>
+  <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/6d28ab3d-356e-4de1-91c8-7b3a4d93fea8" alt="2 Male quarters" width="250" height="250"/>
+</div>
+
+However, this solution introduced a new challenge: when assembling the central screw, originally intended to secure the two halves, now had to ego through the middle of the four pieces of each half.
+
+Even after dividing the sphere into quarters, we faced a persisting challenge: the size was still marginally too large for our 3D printer.
+
+Reducing the size of the sphere further wasn't a viable option. We needed to maintain enough space to ensure that the propellers wouldn't collide with the gimbal, and in turn, the gimbal wouldn't impact the sphere's interior.
+
+
+As outlined in our [Home page](https://github.com/JSA02/r2d3-drone/wiki#7-phase-3), we are actively working on resolving these size and assembly challenges. 
+
+We understand the power of collaboration and the collective ingenuity of the maker community. Therefore, we are openly inviting suggestions, ideas, and experiments from others. If you have access to larger 3D printers or can offer insights into optimizing our design, we would be thrilled to hear from you.
+
+### Axis
+
+Initially, our design incorporated the use of a large screw to secure the sphere's parts together. However, an insight emerged after assembling the phase two drone: we could opt for smaller, more readily available screws. These screws would be used to pierce through the plastic, guided by a small hole, and the pressure exerted would ensure they stay in place.
+
+Our revised design, applicable for both the axis joining the sphere to the gimbal and the connections between the gimbal and the chassis, involves a simple yet effective mechanism:
+
+- **Free side:** The design features a cylinder with one side having a hole to accommodate the protrusion from the chassis and gimbal. This hole is slightly larger than the protrusion, allowing for the necessary rotation.
+- **Fixed sides:** On the opposite side, there's a much smaller hole that acts as a guide for a screw. This screw fastens through the sphere and gimbal, ensuring a secure and stable attachment.
+
+
+<div align="center">
+  <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/637e3919-6dd2-434a-9a22-a40f4b9e0606" alt="Big hole" width="250" height="250"/>
+  <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/9a219248-b655-466a-ac8f-17ff2faab560" alt="Small hole" width="250" height="250"/>
+</div>
+
+## Accessing Our Designs
+You can find all the FreeCAD files of our drone in our repository. The files for this working version are available in the [Working Versions](https://github.com/JSA02/r2d3-drone/tree/main/hw/tests) section, and other test designs can be found under [Tests](https://github.com/JSA02/r2d3-drone/tree/main/hw/tests).
