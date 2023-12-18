@@ -87,7 +87,7 @@ We noticed a need for larger propellers for better flight, which led to a slight
 
 
 <p align="center">
-  <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/b91d28b3-389d-4341-9ffa-8b7c97a91510" alt="r2d3-drone propeller comparison"/>
+  <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/b91d28b3-389d-4341-9ffa-8b7c97a91510" alt="r2d3-drone propeller comparison" width="500" height="500"/>
 </p>
 
 While we initially designed some holes in order to fit a lid for cable management and securing components. Tape proved more effective for these purposes, so the final version has a simplified, rectangular lid which is in our repository for those interested.
