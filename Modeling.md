@@ -18,9 +18,9 @@ Our initial design idea was quite unique: a drone encased in a sphere. This desi
 ### Staying True to Our Original Design
 
 Throughout the development process, we kept close to this original concept. To give you a better idea of what we envisioned, here's a link to the 3D model of our drone chassis:
-
-![All](https://github.com/JSA02/r2d3-drone/assets/40263997/0306285b-01b5-4ff6-afe4-ee4d14b88a19)
-
+<p align="center">
+    ![All](https://github.com/JSA02/r2d3-drone/assets/40263997/0306285b-01b5-4ff6-afe4-ee4d14b88a19)
+</p>
 This model illustrates the basic design and structure we started with and refined over time.
 
 ## Phase one
@@ -53,7 +53,7 @@ The development of our first version began with designing a sketch (croquis) bas
 
 <div align="center">
   <img src="https://github.com/JSA02/r2d3-drone/blob/main/doc/img/chassis/initial_croquis.png" alt="Initial Croquis" width="200" height="200"/>
-  <img src="https://github.com/JSA02/r2d3-drone/blob/main/doc/img/chassis/complete_croquis.png" alt="Complete Croquis" width="200" height="200"/>
+  <img src="https://github.com/JSA02/r2d3-drone/blob/main/doc/img/chassis/complete_croquiis.png" alt="Complete Croquis" width="200" height="200"/>
   <img src="https://github.com/JSA02/r2d3-drone/blob/main/doc/img/chassis/extruded.png" alt="Extruded" width="200" height="200"/>
 </div>
 
