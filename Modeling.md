@@ -65,4 +65,20 @@ The development of our first version began with designing a sketch (croquis) bas
 
 These images illustrate the step-by-step progression from a sketch to a 3D model.
 
+With that first layer and a few more sketches we ended up with the first version we ever printed, having a base on top for the flight controller and a cage bellow for the batterry. The batery was placed directly bellow so it would help stableize the drone once it was inside the sphere, where it would have no ground in the starting point.
+
+This first version looked like this:
+
+<p align="center">
+  <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/c476f1fe-6278-4bb9-a236-2deb33723f61" alt="r2d3-drone version 1"/>
+</p>
+
+However we quickly realized we needed some cuts for the cables to the mottors and in orther to connect the controller to the computer. So after a few designes we decided to go with this one as our next printable version:
+
+<p align="center">
+  <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/354be9cc-838c-4792-8c81-9208a72aee9a" alt="r2d3-drone version 3"/>
+</p>
+
+
+
 
