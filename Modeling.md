@@ -19,7 +19,8 @@ Our initial design idea was quite unique: a drone encased in a sphere. This desi
 
 Throughout the development process, we kept close to this original concept. To give you a better idea of what we envisioned, here's a link to the 3D model of our drone chassis:
 <p align="center">
-    ![All](https://github.com/JSA02/r2d3-drone/assets/40263997/0306285b-01b5-4ff6-afe4-ee4d14b88a19)
+  <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/0306285b-01b5-4ff6-afe4-ee4d14b88a19" alt="r2d3-drone logo" width="500" 
+  height="500"/>
 </p>
 This model illustrates the basic design and structure we started with and refined over time.
 
