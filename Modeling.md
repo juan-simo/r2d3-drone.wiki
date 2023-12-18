@@ -5,6 +5,15 @@ In this section, we will look into the 3D modeling process used for designing va
 ![a0a4329a130663cdb6a98496fe63a3ec](https://github.com/JSA02/r2d3-drone/assets/40263997/abd8f53a-6c71-41cd-9aee-06b2f1cae028)
 
 ## Index
+* [Overview](#overview)
+* [Original Idea](#original-idea)
+* [Phase One](#phase-one)
+* [Phase Two](#phase-two)
+    * [Choice of Software](#choice-of-software)
+    * [First Version](#first-version)
+    * [Second Version](#second-version)
+    * [Working Version](#working-version)
+    * [Propellers](#propellers)
 
 ## Original Idea
 
