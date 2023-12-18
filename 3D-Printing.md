@@ -79,6 +79,7 @@ During flight tests, we observed that some propellers were looser than others, l
 
 As explained in other sections, we encountered limitations with the printer size, preventing us from completing the final phase as initially planned. To address this, we opted to create a scaled-down version of the model, sized at 40% of the original dimensions, primarily for demonstration purposes. While most components were produced following standard procedures, special attention was required for printing the protective sphere. We used an infill of 80% with triangular pattern to improve robustness and used tree supports, saving time and materials. 
  
+![imagen](https://github.com/JSA02/r2d3-drone/assets/73278373/6fe570d3-7bab-43ae-a764-8e90822afcc3)
 
 ## Cost Table
 
