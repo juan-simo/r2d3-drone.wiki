@@ -162,8 +162,8 @@ Another critical design aspect was making the sphere divisible. Without this fea
 
 
 <div align="center">
-  <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/620c8475-08c8-4791-99f1-00aaba77e99d" alt="Female Half" width="400" height="400"/>
-  <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/56e3c702-3c75-46c0-ba64-8311c4b2bbfc" alt="Male Half" width="400" height="400"/>
+  <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/620c8475-08c8-4791-99f1-00aaba77e99d" alt="Female Half" width="350" height="350"/>
+  <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/56e3c702-3c75-46c0-ba64-8311c4b2bbfc" alt="Male Half" width="350" height="350"/>
 </div>
 
 To ensure the sphere remained intact during operation, we intended to utilized the axis attachments to secure the halves with a screw. This not only kept the sphere from falling apart during use but also provided the flexibility to dismantle it when necessary, such as for maintenance or upgrades:
