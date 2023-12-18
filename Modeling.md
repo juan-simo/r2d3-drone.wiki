@@ -65,19 +65,32 @@ The development of our first version began with designing a sketch (croquis) bas
 
 These images illustrate the step-by-step progression from a sketch to a 3D model.
 
-With that first layer and a few more sketches we ended up with the first version we ever printed, having a base on top for the flight controller and a cage bellow for the batterry. The batery was placed directly bellow so it would help stableize the drone once it was inside the sphere, where it would have no ground in the starting point.
+Building upon the initial layer and additional sketches, we achieved our first tangible milestone: the first 3D-printed version of our drone. This design incorporated a top base for the flight controller and a lower cage for the battery. Strategically placing the battery below was crucial for stability, especially when the drone operated inside the sphere, where there is no ground contact at the starting point.
 
-This first version looked like this:
+### First Printed Model
+
+Here is how our first printed version looked:
 
 <p align="center">
   <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/93c982fe-38f8-4d15-a325-deaccfdf73ff" alt="r2d3-drone version 1"/>
 </p>
 
-However we quickly realized we needed some cuts for the cables to the mottors and in orther to connect the controller to the computer. So after a few designes we decided to go with this one as our next printable version:
+### Iteration for Cable Management
+
+However, we soon realized the need for modifications to accommodate cables for the motors and to connect the controller to the computer. After evaluating several designs, we settled on this as our next version to be 3D printed:
 
 <p align="center">
   <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/354be9cc-838c-4792-8c81-9208a72aee9a" alt="r2d3-drone version 3"/>
 </p>
+
+We noticed a need for larger propellers for better flight, which led to a slight increase in the drone's size as you can apreciate. Here's a comparison showing the propeller size change:
+
+
+<p align="center">
+  <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/7a59cce6-d7eb-4ed0-bc3e-53dbb2196fe2" alt="r2d3-drone propeller comparison"/>
+</p>
+
+While we initially designed some holes in order to fit a lid for cable management and securing components. Tape proved more effective for these purposes, so the final version has a simplified, rectangular lid which is in our repository for those interested.
 
 
 
