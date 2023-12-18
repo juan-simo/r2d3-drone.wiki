@@ -82,6 +82,8 @@ We already owned a lipo charger. Any available one would be suitable, specially 
 
 ### RC Control System
 
+The most time-consuming aspect of this project was the initial phase, where we focused on establishing communication with the flight controller. A significant portion of our efforts was spent on trying to accurately receive information from the control sticks. Despite extensive testing, which included developing an ESP32 simulation of the receiver, we faced persistent challenges. The breakthrough came when we discovered that the RC receiver was faulty. Upon replacing it with a new one, the system started working flawlessly, marking a successful resolution to our initial challenges. Always check the electrical connections of your receiver!
+
 ![imagen](https://github.com/JSA02/r2d3-drone/assets/73278373/f6f0db35-489d-45fa-aab8-c6f9bb736888)
 
 #### 1. Flight Controller Connection
