@@ -15,6 +15,9 @@ In this section, we will look into the 3D modeling process used for designing va
     * [Working Version](#working-version)
     * [Propellers](#propellers)
 * [Phase Three](#phase-three)
+    *[Chassis](#chassis)
+    *[Gimbal](#gimbal)
+    *[Sphere](#sphere)
 
 ## Original Idea
 
@@ -131,7 +134,7 @@ About the propelleres, we wont include images of all the four existing versions 
 
 ## Phase three
 
-### Chasis
+### Chassis
 
 In phase three, our focus shifted to refining the chassis to meet specific operational objectives. A key feature in this design phase was the integration of axes extending from the drone. These axes play a crucial role in enabling the drone to pivot inside a gimbal, which is essential for its rolling movement, particularly when moving forward and backward on the ground.
 
@@ -152,5 +155,21 @@ When the drone tilts, it simultaneously tilts the gimbal. This mechanism enables
 </p>
 
 ### Sphere
+
+In the final stage of our design, we focused on the sphere, which needed to align with our original vision yet incorporate practical modifications. One key requirement was having a solid section where the gimbal's axes would attach.
+
+Another critical design aspect was making the sphere divisible. Without this feature, assembling the drone and gimbal inside the sphere would be impossible. To achieve this, we split the sphere into two halves. We used holes at the ends of one half and corresponding protrusions on the other half, allowing the two pieces to fit together around the drone and gimbal components:
+
+
+<div align="center">
+  <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/620c8475-08c8-4791-99f1-00aaba77e99d" alt="Female Half" width="250" height="250"/>
+  <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/56e3c702-3c75-46c0-ba64-8311c4b2bbfc" alt="Male Half" width="250" height="250"/>
+</div>
+
+To ensure the sphere remained intact during operation, we intended to utilized the axis attachments to secure the halves with a screw. This not only kept the sphere from falling apart during use but also provided the flexibility to dismantle it when necessary, such as for maintenance or upgrades:
+
+<p align="center">
+  <img src="https://github.com/JSA02/r2d3-drone/assets/40263997/3eb08f9b-0c64-4d1e-8232-81d97ae948bf" alt="R2D3-Drone Screw"/>
+</p>
 
 
