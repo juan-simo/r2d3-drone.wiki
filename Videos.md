@@ -37,11 +37,11 @@ Here is our working model flying:
 
 https://github.com/JSA02/r2d3-drone/assets/40263997/aeb66057-1f82-4f71-bc00-371fae426af0
 
-
 https://github.com/JSA02/r2d3-drone/assets/40263997/0c2d146e-5473-49ac-a248-7af672541108
 
 We have changed the caps that stop the propellers from being... propelled.
 
+https://github.com/JSA02/r2d3-drone/assets/73278373/315bd69b-7d61-4e68-a141-8674df562e83
 
 
 
