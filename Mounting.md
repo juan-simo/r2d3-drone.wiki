@@ -10,7 +10,7 @@ This section provides an in-depth look at the assembly process of our drone. Cov
     * [2.1](#2.1)
     * [2.2](#2.2)
     * [2.3](#2.3)
-* [Phase Three(#phase-three)
+* [Phase Three](#phase-three)
 
 
 ## Phase One
